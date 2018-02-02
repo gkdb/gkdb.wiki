@@ -1,10 +1,12 @@
-### User account for the GKDB
+### User account
 In the future, the database will be open to everybody with read permissions. But for now, a user account is required to access the GKDB server (read and/or write).  
 Please send an email to [Karel van de Plassche](mailto:k.l.vandeplassche@differ.nl) or [Yann Camenen](mailto:yann.camenen@univ-amu) if you need access.
 
 
-### GKDB python module
-Data is provided to the to the GKDB via an ASCII file following the [JSON][https://en.wikipedia.org/wiki/JSON] format.
+### Python module
+Data is uploaded to the to the GKDB via an ASCII file following the [JSON](https://en.wikipedia.org/wiki/JSON) format. A Python module has been developed to convert the JSON file into a database `Point` and perform checks on the entry validity. Routines to query the database are also available in the Python module.  
+Before [uploading data to the GKDB], you will therefore need to install the Python module:
+
 1. Clone the GKDB repository  
     If you have [SSH keys set up](https://help.github.com/articles/connecting-to-github-with-ssh/):
     ```bash
@@ -20,4 +22,9 @@ Data is provided to the to the GKDB via an ASCII file following the [JSON][https
 3. Install the GKDB module for python (execute the line below in the folder where you cloned the GKDB repository)
     ```bash
     pip3 install --user -e .
+    ```
+
+4. In Python, import the GKDB module
+    ```python
+    from gkdb.core.model import *
     ```
