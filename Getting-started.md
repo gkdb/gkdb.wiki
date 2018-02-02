@@ -1,9 +1,11 @@
-### User account
-In the future, the database will be open to everybody with read permissions. But for now, a user account is required to access the GKDB server (read and/or write).  
-Please send an email to [Karel van de Plassche](mailto:k.l.vandeplassche@differ.nl) or [Yann Camenen](mailto:yann.camenen@univ-amu) if you need access.
+Before playing with the GKDB, you will need to follow the steps below.
+
+### User account (required to query and upload data)
+For now, a user account is required to access the GKDB server with read and/or write permissions.  
+Please send an email to [Karel van de Plassche](mailto:k.l.vandeplassche@differ.nl) or [Yann Camenen](mailto:yann.camenen@univ-amu) to get access.
 
 
-### Python module
+### Python module (required to upload data / optional to query)
 Data is uploaded to the to the GKDB via an ASCII file following the [JSON](https://en.wikipedia.org/wiki/JSON) format. A Python module has been developed to convert the JSON file into a database `Point` and perform checks on the entry validity. Routines to query the database are also available in the Python module.  
 Before [uploading data to the GKDB], you will therefore need to install the Python module:
 
@@ -28,3 +30,4 @@ Before [uploading data to the GKDB], you will therefore need to install the Pyth
     ```python
     from gkdb.core.model import *
     ```
+    When requested, enter your GKDB username and password.
