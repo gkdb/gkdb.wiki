@@ -21,7 +21,7 @@ Before [[uploading data to the GKDB|Uploading data to the GKDB]], you will there
 
 2. If needed, install (i)python3 and pip3 on your computer
 
-3. Install the GKDB module for python (execute the line below in the folder where you cloned the GKDB repository)
+3. Install the GKDB module for python: execute the line below in the folder where you cloned the GKDB repository
     ```bash
     pip3 install --user -e .
     ```
