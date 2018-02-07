@@ -5,11 +5,12 @@ The following tools are available for the GKDB:
 - [GKW-GKDB interface](#gkw-gkdb-interface)
 
 ### GKDB Python module
-To install the GKDB Python module, follow the steps described in the Getting started section.
+Before starting, you need to [install the GKDB Python module](getting-started#gkdb-python-module-required-to-upload-data--optional-to-query) on your computer.  
 Once the module is installed, you can use the gkdb.Point.... To be completed.
 
 ### Jupyter container  
-To be completed.
+You can run Python directly on the GKDB server by using the Jupyter container at <http://jupyter.gkdb.org>.  
+Log in with your GKDB username and password. 
 
 ### GKDB web browser
 The GKDB web browser is accessible at <http://database.gkdb.org>.
