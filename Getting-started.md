@@ -28,6 +28,6 @@ Before [[uploading data to the GKDB|Uploading data to the GKDB]], you will there
 
 4. In Python, import the GKDB module
     ```python
-    from gkdb.core.model import *
+    import gkdb.core.model as gkdb
     ```
     When requested, enter your GKDB username and password.
