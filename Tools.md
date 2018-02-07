@@ -5,7 +5,8 @@ The following tools are available for the GKDB:
 - [GKW-GKDB interface](#gkw-gkdb-interface)
 
 ### GKDB Python module
-To be completed.
+To install the GKDB Python module, follow the steps described in the Getting started section.
+Once the module is installed, you can use the gkdb.Point.... To be completed.
 
 ### Jupyter container  
 To be completed.
