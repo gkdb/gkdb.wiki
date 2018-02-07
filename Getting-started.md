@@ -35,6 +35,7 @@ Before [uploading data to the GKDB](#uploading-data-to-the-gkdb), you will there
 
 ### Querying the GKDB
 The GKDB is an SQL database. As SQL interfaces exist for many languages (Matlab, Python, IDL, Java,...), you can use your favorite tool to access the GKDB server. To connect, you will need to have a valid [user account](#getting-a-user-account-required-to-query-and-upload-data). The server name is `gkdb.org` and the database name `gkdb`.  
-Alternatively, you can use the [GKDB web browser](#gkdb-web-browser) for a quick overview of the database. Or, if you are interested in a Python interface, you can use the [GKDB Python module](#gkdb-python-module) developed within the GKDB project.
+Alternatively, you can use the [GKDB web browser](#gkdb-web-browser) for a quick overview of the database. Or, if you are interested in a Python interface, you can use the [GKDB Python module](#gkdb-python-module) developed within the GKDB project.  
+[[Examples of SQL queries|Documentation]] are provided in the documentation section.
 
 ### Uploading data to the GKDB
