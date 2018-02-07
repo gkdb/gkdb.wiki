@@ -1,11 +1,12 @@
-Before playing with the GKDB, you will need to follow the steps below.
+To access the GKDB, you will first need a [user account](#getting-a-user-account).  Once you a have a user account, you can [query the database](#querying-the-gkdb).  
+If you want to [upload data to the GKDB](), you will need to [install the GKDB Python module](#install-the-gkdb-python-module).  
 
-### User account (required to query and upload data)
+### Getting a user account (required to query and upload data)
 For now, a user account is required to access the GKDB server with read and/or write permissions.  
 Please send an email to [Karel van de Plassche](mailto:k.l.vandeplassche@differ.nl) or [Yann Camenen](mailto:yann.camenen@univ-amu) to get access.
 
 
-### Python module (required to upload data / optional to query)
+### Install the GKDB Python module (required to upload data / optional to query)
 Data is uploaded to the to the GKDB via an ASCII file following the [JSON](https://en.wikipedia.org/wiki/JSON) format. A Python module has been developed to convert the JSON file into a database `Point` and perform checks on the entry validity. Routines to query the database are also available in the Python module.  
 Before [[uploading data to the GKDB|Uploading data to the GKDB]], you will therefore need to install the Python module:
 
@@ -31,3 +32,9 @@ Before [[uploading data to the GKDB|Uploading data to the GKDB]], you will there
     import gkdb.core.model as gkdb
     ```
     When requested, enter your GKDB username and password.
+
+### Querying the GKDB
+The GKDB is an SQL database. As SQL interfaces exist for many languages (Matlab, Python, IDL, Java,...), you can use your favorite tool to access the GKDB server. To connect, you will need to have a valid [[user account|Getting started]]. The server name is `gkdb.org` and the database name `gkdb`.  
+Alternatively, you can use the [GKDB web browser](#gkdb-web-browser) for a quick overview of the database. Or, if you are interested in a Python interface, you can use the [GKDB module](#gkdb-python-module) developed within the GKDB project.
+
+### Uploading data to the GKDB
