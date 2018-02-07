@@ -1,4 +1,4 @@
-To access the GKDB, you will first need a [user account](##getting-a-user-account-required-to-query-and-upload-data). Once you a have a user account, you can [query the database](#querying-the-gkdb).  
+To access the GKDB, you will first need a [user account](#getting-a-user-account-required-to-query-and-upload-data). Once you a have a user account, you can [query the database](#querying-the-gkdb).  
 If you want to [upload data to the GKDB](#uploading-data-to-the-gkdb), you will need to [install the GKDB Python module](#install-the-gkdb-python-module-required-to-upload-data--optional-to-query).  
 
 ### Getting a user account (required to query and upload data)
@@ -34,7 +34,7 @@ Before [uploading data to the GKDB](#uploading-data-to-the-gkdb), you will there
     When requested, enter your GKDB username and password.
 
 ### Querying the GKDB
-The GKDB is an SQL database. As SQL interfaces exist for many languages (Matlab, Python, IDL, Java,...), you can use your favorite tool to access the GKDB server. To connect, you will need to have a valid [[user account|Getting started]]. The server name is `gkdb.org` and the database name `gkdb`.  
-Alternatively, you can use the [GKDB web browser](#gkdb-web-browser) for a quick overview of the database. Or, if you are interested in a Python interface, you can use the [GKDB module](#gkdb-python-module) developed within the GKDB project.
+The GKDB is an SQL database. As SQL interfaces exist for many languages (Matlab, Python, IDL, Java,...), you can use your favorite tool to access the GKDB server. To connect, you will need to have a valid [user account](#getting-a-user-account-required-to-query-and-upload-data). The server name is `gkdb.org` and the database name `gkdb`.  
+Alternatively, you can use the [GKDB web browser](#gkdb-web-browser) for a quick overview of the database. Or, if you are interested in a Python interface, you can use the [GKDB Python module](#gkdb-python-module) developed within the GKDB project.
 
 ### Uploading data to the GKDB
