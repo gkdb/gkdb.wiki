@@ -1,11 +1,12 @@
 ## GKDB ##
-### Database schema ###
-### GKDB parameters description ###
-### Examples of SQL queries ###
+- Database schema 
+- GKDB parameters description 
+- Examples of SQL queries 
+- JSON file example
 
-## Codes interfaces ##
-### GKW ###
-### GENE ###
+## Codes interface ##
+- GKW 
+- GENE 
 
 ## Presentations ##
 
