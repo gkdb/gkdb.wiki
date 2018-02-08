@@ -11,14 +11,7 @@ The GKDB is a PostgreSQL database and is hosted at `gkdb.org`. It stores the inp
 The [database schema]() and the [GKDB parameters definition]() are described in the documentation section.
 
 ### Contributing to the GKDB ###
-There are several steps in uploading results to the database.
-They are roughly shown in the following figure.
-First, you must provide the output data in the [GKDB JSON](doc/IO/gkdb_json.md) format.
-You should also provide the input file for your code so we can extract the relevant parameters.
-These are combined into a single `Point`, uploaded to the staging database and validated.
-If all checks passed the `Point` will be added to the main database automatically.
-
-![Procedure for adding data](../gkdb/doc/img/input_procedure.png)
+To be updated.
 
 ### Codes interfaced with the GKDB ###
 The gyro-kinetic code [GKW](https://bitbucket.org/gkw/gkw/wiki/Home) is interfaced with the GKDB. The conversion of GKW data to the GKDB format is documented [here]() and a [Matlab package](tools#gkw-gkdb-interface) has been developed to convert the data and generate a JSON file for submission to the GKDB. 
