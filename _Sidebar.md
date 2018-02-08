@@ -1,4 +1,6 @@
 * **[[Home]]**  
+  * *[The GKDB project](home#the-gyro-kinetic-database-gkdb-project)*
+  * *[Database overview](home#database-overview)*
 * **[[Getting started]]**  
   * *[Get a user account](getting-started#user-account-required-to-query-and-upload-data)*  
   * *[Install the GKDB Python module](getting-started#gkdb-python-module-required-to-upload-data--optional-to-query)*    
