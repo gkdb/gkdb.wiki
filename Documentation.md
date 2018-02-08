@@ -1,1 +1,12 @@
-List here the available documentation: I/O description, database schema, papers, presentations, etc...
+## GKDB ##
+### Database schema ###
+### GKDB parameters description ###
+### Examples of SQL queries ###
+
+## Codes interfaces ##
+### GKW ###
+### GENE ###
+
+## Presentations ##
+
+## Publications ##
