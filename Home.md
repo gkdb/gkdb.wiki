@@ -16,7 +16,7 @@ The [database schema]() and the [GKDB parameters definition](https://github.com/
 The database is meant to be a community tool and the hope is that many users will contribute to populate the GKDB. The main steps to upload data to the GKDB are:
 - At the user level
   - Generate a [JSON file](https://en.wikipedia.org/wiki/JSON) containing gyro-kinetic simulation results converted to the [GKDB format](https://github.com/gkdb/gkdb/raw/master/doc/IO/IOGKDB.pdf)
-  - Use the [GKDB Python module]() to convert the JSON file into an SQL entry. This entry is stored in a temporary database
+  - Use the [GKDB Python module](tools#gkdb-python-module) to convert the JSON file into an SQL entry. This entry is stored in a temporary database
 - At the server level (performed automatically)
   - Compute derived quantities for more convenient queries 
   - Check the entry validity (fields dimensions, ranges, etc.)
