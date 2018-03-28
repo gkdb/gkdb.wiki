@@ -7,7 +7,7 @@ Please send an email to [Karel van de Plassche](mailto:k.l.vandeplassche@differ.
 
 
 ### GKDB Python module (required to upload data / optional to query)
-Data is uploaded to the to the GKDB via an ASCII file following the [JSON](https://en.wikipedia.org/wiki/JSON) format. A Python module has been developed to convert the JSON file into a database `Point` and perform checks on the entry validity. Routines to query the database are also available in the Python module.  
+Data is uploaded to the GKDB via an ASCII file following the [JSON](https://en.wikipedia.org/wiki/JSON) format. A Python module has been developed to convert the JSON file into a database `Point` and perform checks on the entry validity. Routines to query the database are also available in the Python module.  
 Before [uploading data to the GKDB](#uploading-data-to-the-gkdb), you will therefore need to install the Python module:
 
 1. Clone the GKDB repository  
