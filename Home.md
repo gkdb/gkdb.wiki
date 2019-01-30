@@ -1,3 +1,7 @@
+# GKDB PROJECT HAS MOVED TO GITLAB
+
+The GKDB project and related documentation has moved to https://gitlab.com/gkdb/gkdb. If you landed on this page by visiting gkdb.org, please clear your browser cache https://www.refreshyourcache.com.
+
 ## The Gyro-Kinetic DataBase (GKDB) project
 The Gyro-Kinetic DataBase (GKDB) is a publicly accessible database of &delta;f flux-tube  gyro-kinetic simulations of tokamak plasmas. It was designed to serve the following purposes: 
 * Repository for simulation data used in publications and conferences
